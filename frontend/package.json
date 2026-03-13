@@ -98,6 +98,6 @@
     "tailwindcss-animate": "^1.0.7",
     "ts-jest": "^29.4.6",
     "typescript": "^5",
-    "undici": "^7.16.0"
+    "undici": "^7.24.0"
   }
 }
